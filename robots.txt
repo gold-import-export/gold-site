@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gold-import-export.github.io/gold-site/sitemap.xml
